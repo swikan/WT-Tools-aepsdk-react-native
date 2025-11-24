@@ -37,10 +37,10 @@
   resolved "https://registry.yarnpkg.com/@adobe/react-native-aepedgeidentity/-/react-native-aepedgeidentity-7.0.0.tgz#b01baf3c887d4f05c4a90d42700caf407d272267"
   integrity sha512-wfEaLJ82coqZq81ghdhTmVpv80wk3do6YW1EcD/eGk01IzBtmtIpRUIZOM6at+TbJSWjf6xkQQAe1jLi5ihWbA==
 
-"@adobe/react-native-aepmessaging@^7.0.0":
-  version "7.0.0"
-  resolved "https://registry.yarnpkg.com/@adobe/react-native-aepmessaging/-/react-native-aepmessaging-7.0.0.tgz#51c92f69fd0cb206f6adbc05e590ab33fa96d2f4"
-  integrity sha512-UNLkxmqK3CQ/37Fb3Cw+2qwtQaTVFwDgGIJUXyYlqMkufmI7cMsajGiMpgtMYXrLET46qDnSb5W9Jlui1AFLcw==
+"@adobe/react-native-aepmessaging@^7.2.0":
+  version "7.2.0"
+  resolved "https://registry.yarnpkg.com/@adobe/react-native-aepmessaging/-/react-native-aepmessaging-7.2.0.tgz#79b09840c41093b26ef32179e0960da4b512edf3"
+  integrity sha512-mdbvXFvosGG8iYZJxVY0pMtWtdNSRsO5snaUK46Y2haNCkEg9lYcguEARAXZNMLvp50WzHCln0aAgfCxBA2Gsw==
 
 "@adobe/react-native-aepoptimize@^7.0.0":
   version "7.0.0"
